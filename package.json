@@ -1,0 +1,18 @@
+{
+  "name": "men-stack-crud-app",
+  "version": "1.0.0",
+  "description": "MEN stack CRUD app",
+  "license": "ISC",
+  "author": "Prudhvi",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "dotenv": "^17.3.1",
+    "ejs": "^4.0.1",
+    "express": "^5.2.1",
+    "mongoose": "^9.2.4"
+  }
+}
